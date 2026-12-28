@@ -5,7 +5,7 @@
   "type": "module",
   "dependencies": {
     "@vercel/oidc": "3.8.10",
-    "@workflow/world-local": "5.1.1",
-    "@workflow/world-vercel": "5.2.1"
+    "@workflow/world-local": "5.7.3",
+    "@workflow/world-vercel": "5.13.2"
   }
 }
